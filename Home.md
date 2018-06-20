@@ -20,9 +20,7 @@ Anthony Amanse
 
 # Code
 
-https://github.com/AnthonyAmanse/kitura-kubernetes/tree/initial-microservice
-
-> will be moved to IBM repo
+https://github.com/IBM/kitura-on-kubernetes
 
 # Video
 
@@ -40,7 +38,7 @@ When you have completed this code pattern, you will understand how to:
 
 # Flow
 
-![Architecture diagram](https://github.com/AnthonyAmanse/kitura-kubernetes/blob/initial-microservice/docs/architecture.png)
+![Architecture diagram](https://github.com/IBM/kitura-on-kubernetes/blob/master/docs/architecture.png)
 
 1. The first time the iOS app opens, it would try to register through the Users microservice.
 2. The Users microservice communicates with an external service for its avatar assignment to the user.
